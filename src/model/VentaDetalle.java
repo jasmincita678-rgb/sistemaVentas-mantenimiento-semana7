@@ -19,7 +19,9 @@ public class VentaDetalle {
     }
 
     public double calcularSubtotal() {
-        // BUG intencional: si cantidad negativa, subtotal negativo (no valida)
+        if (cantidad < 0) {
+            throw new IllegalArgumentException("La cantidad no puede ser negativa");
+        }
         return producto.getPrecio() * cantidad;
     }
 }
