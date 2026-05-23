@@ -1,8 +1,12 @@
-*.class
-*.log
+.vscode/
 bin/
 out/
+
+
+
+*.class
+*.log
 target/
 .idea/
-.vscode/
 .DS_Store
+
